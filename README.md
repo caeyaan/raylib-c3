@@ -13,6 +13,7 @@ fn int main(String[] args)
     rl::setTargetFPS(60);
     while (!rl::windowShouldClose())
     {
+        if (rl::isKeyPressed(rl::Key.KEY_F)) rl::toggleFullscreen();
         rl::beginDrawing();
             rl::clearBackground(rl::getColor(0x000000FF));
             rl::drawText("Hello", 40, 36, 48, rl::getColor(0xFFFFFFFF));
