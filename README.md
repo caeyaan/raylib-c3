@@ -1,5 +1,5 @@
 # raylib-c3
-Raylib 6.2 bindings for C3, all in camelCase and with enums.
+Raylib 6.5 bindings for C3, all in camelCase and with enums.
 
 Copy the file into your C3 `src/` directory, then use it like this:
 ```C3
