@@ -1,9 +1,7 @@
 # raylib-c3
-Raylib 6.2 bindings for C3.
+Raylib 6.2 bindings for C3, all in camelCase and with enums.
 
-Sadly in C3 you don't get PascalCase functions, so i decided to make it camelCase instead.
-
-Copy the file in your C3 src/ directory, then use it like this:
+Copy the file into your C3 `src/` directory, then use it like this:
 ```C3
 import rl;
 
@@ -23,4 +21,10 @@ fn int main(String[] args)
     return 0;
 }
 ```
-I should mention better projects exist. I'm still sharing it because I made it by hand...
+
+Implemented enums are:
+- `rl::Key` for keyboard keys constants
+- `rl::Mouse` for mouse buttons
+-  `rl::Hue` for Raylib colors
+
+All the Raylib types are supported. 
